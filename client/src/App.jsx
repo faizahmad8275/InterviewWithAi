@@ -13,7 +13,7 @@ import InterviewReport from "./pages/InterviewReport";
 
 
 
-export const ServerUrl = "http://localhost:8000"
+export const ServerUrl = "https://interviewwithai-2ets.onrender.com"
 
 
 function App(){
